@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Suttind Star Rewards",
+    "slug": "suttind-star-rewards",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.suttind.starrewards",
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.suttind.starrewards",
+      "versionCode": 1
+    },
+    "plugins": ["expo-font"]
+  }
+}
